@@ -1,0 +1,13 @@
+[package]
+name = "voice_input_core_apple"
+version = "0.1.0"
+edition = "2021"
+description = "Apple platform (macOS/iOS) implementations for voice_input_core traits"
+license = "MIT OR Apache-2.0"
+
+[features]
+default = ["std"]
+std = []
+
+[dependencies]
+voice_input_core = { path = "../voice_input_core" }

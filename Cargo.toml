@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = [
+    "voice_input_core",
+    "voice_input_core_ffi",
+    "voice_input_core_apple",
+    "voice_input_core_windows",
+    "voice_input_core_android",
+]

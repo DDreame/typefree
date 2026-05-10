@@ -1,0 +1,14 @@
+[package]
+name = "voice_input_core_android"
+version = "0.1.0"
+edition = "2021"
+description = "Android platform implementations for voice_input_core traits"
+license = "MIT OR Apache-2.0"
+
+[features]
+default = ["std"]
+std = []
+
+[dependencies]
+voice_input_core = { path = "../voice_input_core" }
+jni = { version = "0.21", features = ["invocation"], optional = true }
